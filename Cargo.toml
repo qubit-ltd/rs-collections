@@ -1,13 +1,12 @@
 [package]
 name = "qubit-collections"
-version = "0.2.8"
+version = "0.3.0"
 edition = "2024"
-rust-version = "1.94"
+rust-version = "1.100.1"
 authors = ["Haixing Hu <starfish.hu@gmail.com>"]
 license = "Apache-2.0"
 repository = "https://github.com/qubit-ltd/rs-collections"
 description = "Custom collection types for specialized access and traversal patterns"
-homepage = "https://github.com/qubit-ltd/rs-collections"
 documentation = "https://docs.rs/qubit-collections"
 readme = "README.md"
 keywords = ["collections", "index", "ordered", "map", "qubit"]
